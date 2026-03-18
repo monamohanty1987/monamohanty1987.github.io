@@ -622,8 +622,8 @@ img { max-width: 100%; display: block; }
 }
 .project-card.featured {
   grid-column: span 3;
-  background: linear-gradient(135deg, var(--navy) 0%, #1e1b4b 100%);
-  border-color: transparent;
+  background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 100%);
+  border-color: rgba(99,102,241,.2);
 }
 
 .project-card-inner { padding: 28px; }
@@ -664,7 +664,7 @@ img { max-width: 100%; display: block; }
   color: var(--navy);
   margin-bottom: 10px;
 }
-.featured .project-card-inner h3 { color: white; }
+.featured .project-card-inner h3 { color: var(--navy); }
 
 .project-card p {
   font-size: .9rem;
@@ -672,7 +672,7 @@ img { max-width: 100%; display: block; }
   line-height: 1.65;
   margin-bottom: 18px;
 }
-.featured .project-card-inner p { color: #94a3b8; }
+.featured .project-card-inner p { color: var(--slate); }
 
 .project-tags {
   display: flex;
@@ -690,9 +690,9 @@ img { max-width: 100%; display: block; }
   border-radius: 6px;
 }
 .featured .project-tags span {
-  background: rgba(255,255,255,.07);
-  border-color: rgba(255,255,255,.15);
-  color: #94a3b8;
+  background: rgba(99,102,241,.08);
+  border-color: rgba(99,102,241,.2);
+  color: var(--accent);
 }
 
 /* ── CERTIFICATIONS ─────────────────────────────────────────────── */
