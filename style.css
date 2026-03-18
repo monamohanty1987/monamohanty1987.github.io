@@ -190,15 +190,15 @@ img { max-width: 100%; display: block; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+  background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 50%, #eff6ff 100%);
 }
 
 .hero-grid {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(99,102,241,.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(99,102,241,.08) 1px, transparent 1px);
+    linear-gradient(rgba(99,102,241,.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99,102,241,.1) 1px, transparent 1px);
   background-size: 50px 50px;
   mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
 }
@@ -240,7 +240,7 @@ img { max-width: 100%; display: block; }
   font-weight: 800;
   letter-spacing: -2px;
   line-height: 1.05;
-  color: white;
+  color: var(--navy);
   margin-bottom: 16px;
 }
 .hero-name .accent {
@@ -252,14 +252,14 @@ img { max-width: 100%; display: block; }
 .hero-title {
   font-size: clamp(1rem, 2.5vw, 1.375rem);
   font-weight: 500;
-  color: var(--slate-2);
+  color: var(--slate);
   margin-bottom: 20px;
   font-family: var(--mono);
 }
 
 .hero-sub {
   font-size: 1.0625rem;
-  color: #94a3b8;
+  color: var(--slate);
   max-width: 560px;
   line-height: 1.7;
   margin-bottom: 28px;
@@ -272,9 +272,9 @@ img { max-width: 100%; display: block; }
   margin-bottom: 36px;
 }
 .hero-tags span {
-  background: rgba(99,102,241,.15);
-  border: 1px solid rgba(99,102,241,.3);
-  color: var(--accent-2);
+  background: rgba(99,102,241,.08);
+  border: 1px solid rgba(99,102,241,.25);
+  color: var(--accent);
   font-size: .8125rem;
   font-weight: 500;
   padding: 5px 12px;
@@ -289,13 +289,13 @@ img { max-width: 100%; display: block; }
   margin-bottom: 48px;
 }
 .hero-actions .btn-outline {
-  border-color: rgba(255,255,255,.2);
-  color: white;
-  background: transparent;
+  border-color: var(--border);
+  color: var(--navy);
+  background: white;
 }
 .hero-actions .btn-outline:hover {
-  border-color: var(--accent-2);
-  color: var(--accent-2);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .hero-socials {
@@ -307,14 +307,15 @@ img { max-width: 100%; display: block; }
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid rgba(255,255,255,.15);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  color: #94a3b8;
+  color: var(--slate);
+  background: white;
   transition: all .2s;
 }
 .hero-socials a:hover {
-  border-color: var(--accent-2);
-  color: var(--accent-2);
+  border-color: var(--accent);
+  color: var(--accent);
   background: var(--accent-glow);
 }
 .hero-socials svg { width: 18px; height: 18px; }
@@ -327,7 +328,7 @@ img { max-width: 100%; display: block; }
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  color: #475569;
+  color: var(--slate);
   font-size: .75rem;
   font-weight: 500;
   letter-spacing: 1px;
